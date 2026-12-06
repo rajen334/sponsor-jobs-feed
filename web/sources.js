@@ -24,8 +24,9 @@
 
   /* ---- Role checks ---- */
   const DOTNET = /\.net\b|\bc#|dotnet|asp\.net|blazor/i, OTHER_STACK = /\b(python|java(?!script)|c\+\+|golang|rust|php|ruby|scala|kotlin|swift|salesforce|sap|dynamics 365|d365)(?![\w+])/i;
-  const QA = /\b(qa|tester|testing|test (?:engineer|analyst|lead|manager|automation)|sdet|quality assurance|automation engineer|testautomatisierung|softwaretester)\b/i;
-  const NOT_SOFTWARE_QA = /\b(electrical|mechanical|food|chemical|laborator|clinical|medical device|manufacturing|construction|civil|hvac|water|qc|auditor|pharma|lab)\b/i;
+  const QA = /\b(qa|tester|testing|test (?:engineer|analyst|lead|manager|automation)|sdet|quality assurance|(?:test|qa) automation engineer|testautomatisierung|softwaretester)\b/i;
+  // Testing that isn't software QA: hardware, field and flight tests, network or industrial automation.
+  const NOT_SOFTWARE_QA = /\b(electrical|mechanical|food|chemical|laborator|clinical|medical device|manufacturing|construction|civil|hvac|water|qc|auditor|pharma|lab|field|flight|network|devops|mes|plc|process|industrial|hardware|rf|vehicle|robotics|embedded hardware)\b/i;
   const CARE = /\b(care (?:assistant|worker|giver)|carer|healthcare assistant|health care assistant|support worker|home care|hca|pflegehelfer\w*|pflegeassist\w*|altenpflegehelfer\w*|betreuungskraft|zorgmedewerker|helpende|verzorgende|thuiszorg)\b/i;
   // Nursing roles are left out of care (nurses, nursing associates, and their German and Dutch titles).
   const NURSING = /\b(nurses?|nursing associate|rgn|rmn|pflegefachkraft|pflegefachfrau|pflegefachmann|krankenschwester|gesundheits- und krankenpfleger\w*|verpleegkundige)\b/i;
@@ -38,7 +39,8 @@
     if (NOT_LEVEL.test(title)) return false;
     if (cat === 'qa') return QA.test(title) && !NOT_SOFTWARE_QA.test(title);
     if (DOTNET.test(title)) return true;
-    if (OTHER_STACK.test(title) || !/\b(developer|engineer|programmer|entwickler|ontwikkelaar)\b/i.test(title)) return false;
+    // A generic title must still be a software developer's ("Software Engineer", "Backend Developer"), not "Solutions Engineer".
+    if (OTHER_STACK.test(title) || !/\b(software|developer|programmer|backend|back-end|full[- ]?stack|entwickler|ontwikkelaar)\b/i.test(title)) return false;
     return text == null || (text.match(/\.net\b|\bc#/gi) || []).length >= 2;     // a generic title needs the stack in the advert
   }
   const levelOf = t => /\b(lead|principal|staff|head|architect)\b/i.test(t) ? 'Lead' : /\b(senior|sr\.?|snr)\b/i.test(t) ? 'Senior' : 'Mid';
@@ -255,7 +257,7 @@
   }
 
   const api = { COUNTRIES, QUERIES, queries, roleOk, levelOf, NO_SPONSOR, YES_SPONSOR, sponsorshipSignal, plainText, sanitise, parseSalary,
-    ukSponsors, intlSponsors, skilledWorkerA, likelihood, HOME_ONLY, abroadReason, UK_THRESHOLD, searchUrl, detailUrl, parseSearch, parseJob, sponsorFor, collect };
+    ukSponsors, intlSponsors, intlName, skilledWorkerA, likelihood, HOME_ONLY, abroadReason, UK_THRESHOLD, searchUrl, detailUrl, parseSearch, parseJob, sponsorFor, collect };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.JobSources = api;
 })(typeof window !== 'undefined' ? window : globalThis);

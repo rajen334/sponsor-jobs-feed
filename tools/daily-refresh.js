@@ -34,6 +34,8 @@ const SOURCES = {
   'intl-dotnet': ['fetch-intl.js', '--cat', 'dotnet'],
   'intl-qa': ['fetch-intl.js', '--cat', 'qa'],
   'intl-care': ['fetch-intl.js', '--cat', 'care'],
+  // Employers' own job boards (Greenhouse, Lever, Ashby) and Arbeitnow: open APIs, all four countries, all categories.
+  'open': ['fetch-open.js'],
 };
 // Sync options offered in the app. "all" is the daily list in daily-sources.json.
 const PRESETS = {
@@ -41,7 +43,7 @@ const PRESETS = {
   dotnet: ['reed-dotnet', 'linkedin-dotnet', 'cvlibrary-dotnet'],
   qa: ['reed-qa', 'linkedin-qa', 'cvlibrary-qa'],
   care: ['care', 'nhs'],
-  europe: ['intl-dotnet', 'intl-qa', 'intl-care'],
+  europe: ['intl-dotnet', 'intl-qa', 'intl-care', 'open'],
 };
 
 function config() {
@@ -59,8 +61,10 @@ function config() {
 function takeLock() {
   fs.mkdirSync(path.dirname(LOCK), { recursive: true });
   if (fs.existsSync(LOCK)) {
-    const age = Date.now() - fs.statSync(LOCK).mtimeMs;
-    if (age < 6 * 3600e3) { console.log(`another refresh is running (${LOCK}, started ${Math.round(age / 60e3)} min ago); stopping`); return false; }
+    const age = Date.now() - fs.statSync(LOCK).mtimeMs, pid = +fs.readFileSync(LOCK, 'utf8');
+    const alive = (() => { try { process.kill(pid, 0); return true; } catch (e) { return e.code === 'EPERM'; } })();
+    // A lock left by a run that was killed (e.g. the PC shut down) doesn't block the next run.
+    if (alive && age < 6 * 3600e3) { console.log(`another refresh is running (${LOCK}, started ${Math.round(age / 60e3)} min ago); stopping`); return false; }
     console.log('removing a stale lock from a run that didn\'t finish');
   }
   fs.writeFileSync(LOCK, String(process.pid));
@@ -115,7 +119,7 @@ async function refreshRegister() {
       try { register = await refreshRegister(); log.push({ id: 'register', ok: true, changed: register.changed }); }
       catch (e) { console.warn('!!! register refresh failed: ' + e.message); log.push({ id: 'register', ok: false, error: e.message }); }
       // Irish permit counts and the Dutch IND register change monthly at most, but they are small to fetch.
-      if (cfg.sources.some(id => id.startsWith('intl-'))) log.push({ id: 'intl-register', ok: node('build-intl-sponsors.js') });
+      if (cfg.sources.some(id => id.startsWith('intl-') || id === 'open')) log.push({ id: 'intl-register', ok: node('build-intl-sponsors.js') });
     }
     // When each job board last synced, shown in the app (runs from before this was recorded come from the last run's log).
     const sourceRuns = before.meta.sourceRuns ? { ...before.meta.sourceRuns }
