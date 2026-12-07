@@ -2513,5 +2513,148 @@
   -4.316
  ],
  "place:fife - dunfermline|Scotland": null,
- "place:mid argyll / kintyre|Scotland": null
+ "place:mid argyll / kintyre|Scotland": null,
+ "pc:ME19 4YT": [
+  51.278,
+  0.396
+ ],
+ "pc:RH13 5PX": [
+  51.071,
+  -0.315
+ ],
+ "place:worsley|England": [
+  53.505,
+  -2.387
+ ],
+ "place:groningen|": null,
+ "place:veenendaal|": null,
+ "place:utrecht|": null,
+ "place:woerden|": null,
+ "place:delft|": null,
+ "place:zuid-holland|": null,
+ "place:dublin|": [
+  52.281,
+  1.171
+ ],
+ "place:staffordshire|England": null,
+ "place:amsterdam|": null,
+ "place:noord-holland|": null,
+ "place:noordwijk|": null,
+ "place:netherlands - alkmaar|": null,
+ "place:rotterdam|": null,
+ "place:south holland|": null,
+ "place:cheltenham|England": [
+  51.901,
+  -2.077
+ ],
+ "place:sedgefield|England": [
+  54.653,
+  -1.452
+ ],
+ "place:nieuwegein|": null,
+ "place:seaton delaval|England": [
+  55.072,
+  -1.526
+ ],
+ "place:rochdale|England": [
+  53.617,
+  -2.157
+ ],
+ "place:wellesbourne|England": [
+  52.196,
+  -1.593
+ ],
+ "place:cramlington|England": [
+  55.087,
+  -1.588
+ ],
+ "place:rijswijk|": null,
+ "place:stonehouse|England": [
+  51.746,
+  -2.282
+ ],
+ "place:limerick metropolitan|": null,
+ "place:north holland|": null,
+ "place:amstelveen|": null,
+ "place:arnhem|": null,
+ "place:gelderland|": null,
+ "place:barwick in elmet|England": [
+  53.832,
+  -1.394
+ ],
+ "oc:B3": [
+  52.484,
+  -1.904
+ ],
+ "place:göttingen|": null,
+ "place:lower saxony|": null,
+ "place:almere|": null,
+ "place:flevoland|": null,
+ "place:stratford-upon-avon|England": [
+  52.193,
+  -1.706
+ ],
+ "place:bangor|Wales": [
+  53.228,
+  -4.128
+ ],
+ "place:bristol|": [
+  51.453,
+  -2.601
+ ],
+ "place:christchurch|England": [
+  50.738,
+  -1.782
+ ],
+ "place:great malvern|England": [
+  52.111,
+  -2.33
+ ],
+ "place:berlin|": null,
+ "place:ennis|": null,
+ "place:county clare|": null,
+ "place:munich|": null,
+ "place:bavaria|": null,
+ "place:oberkochen|": null,
+ "place:baden-württemberg|": null,
+ "place:dundee|Scotland": [
+  56.458,
+  -2.974
+ ],
+ "place:sassenheim|": null,
+ "place:galway|": null,
+ "place:county galway|": null,
+ "place:amersfoort|": null,
+ "place:tyneside|": null,
+ "place:petersfield|England": [
+  51.004,
+  -0.938
+ ],
+ "place:warwick|England": [
+  52.283,
+  -1.589
+ ],
+ "oc:IV1": [
+  57.484,
+  -4.235
+ ],
+ "place:the hague|": [
+  53.449,
+  -2.002
+ ],
+ "place:letterkenny|": null,
+ "place:county donegal|": null,
+ "place:market drayton|": [
+  52.904,
+  -2.484
+ ],
+ "place:stone|England": [
+  52.901,
+  -2.145
+ ],
+ "place:royal leamington spa|England": [
+  52.292,
+  -1.536
+ ],
+ "place:west yorkshire|England": null
 }

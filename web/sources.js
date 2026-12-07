@@ -146,11 +146,13 @@
       else if (p.thisYear > 0) add(2, `${p.thisYear} employment permit${p.thisYear > 1 ? 's' : ''} issued to this employer in ${y}, the last in ${fmtMonth(p.last)}`);
       else if (p.lastYear > 0) add(1, `${p.lastYear} employment permit${p.lastYear > 1 ? 's' : ''} issued to this employer in ${y - 1}, none so far in ${y}`);
     } else if (country === 'NL' && j.sponsor) add(2, 'Recognised sponsor with the IND (can bring in highly skilled migrants)');
-    else if (country === 'DE') {
-      const route = j.route || germanyRoute(j);
+    if (country !== 'UK') {
+      const route = j.route || abroadRoute(j);
       if (route === 'opportunity card') add(2, 'The advert welcomes Opportunity Card (Chancenkarte) holders');
-      else if (route === 'blue card possible') add(1, 'English-language advert (international team): a Blue Card is possible with this job offer; ask about visa support');
-      if (route !== 'visa support') add(0, 'Germany has no sponsor register: any employer can hire through the EU Blue Card when the role and salary qualify');
+      else if (route === 'blue card possible') add(1, 'English-language advert (international team): an EU Blue Card is possible with this job offer; ask about visa support');
+      else if (route === 'relocation') add(0, 'The advert offers relocation: moving from the UK is possible');
+      if (country === 'DE' && route !== 'visa support') add(0, 'Germany has no sponsor register: any employer can hire through the EU Blue Card when the role and salary qualify');
+      if (country === 'NL' && !j.sponsor && j.employerType !== 'Agency') add(0, 'Not an IND recognised sponsor: the EU Blue Card doesn\'t need one, the highly skilled migrant permit does');
     }
     if (j.companySize?.band === 'Large') add(1, 'Large employer');
     if (j.employerType === 'Agency') add(-1, 'Recruitment agency: the employer isn\'t named');
@@ -201,47 +203,51 @@
   // Who the employer is, by country; null drops the job.
   //  - Agencies, in every country: only when the advert offers sponsorship or visa support (their client isn't named).
   //  - UK: a direct employer with an A-rated Skilled Worker licence.
-  //  - Ireland: an employer with employment permits issued this year or last (it has hired from abroad).
-  //  - Netherlands: an IND recognised sponsor (it can bring in highly skilled migrants).
-  //  - Germany (no register: any employer can hire through the EU Blue Card): see germanyRoute().
+  //  - Ireland, Germany, Netherlands: see abroadRoute().
   //  - Outside the UK, no adverts that only consider people already living or allowed to work there.
   function sponsorFor(job, country, registers) {
     const agency = SM.isAgency(job.company);
-    if (country !== 'UK' && abroadReason({ ...job, country })) return null;
-    if (country === 'DE') return { employerType: agency ? 'Agency' : 'Direct', sponsor: null, route: germanyRoute({ ...job, country }) };
-    if (agency) return job.sponsorship === 'offered' ? { employerType: 'Agency', sponsor: null } : null;
     if (country === 'UK') {
+      if (agency) return job.sponsorship === 'offered' ? { employerType: 'Agency', sponsor: null } : null;
       const sp = registers.UK && registers.UK(job.company);
       return skilledWorkerA(sp) ? { employerType: 'Direct', sponsor: sp } : null;
     }
-    const sp = registers[country] ? registers[country](job.company) : null;
-    return sp ? { employerType: 'Direct', sponsor: sp } : null;
+    const sp = !agency && registers[country] ? registers[country](job.company) || null : null;
+    const j = { ...job, country, sponsor: sp, employerType: agency ? 'Agency' : 'Direct' };
+    if (abroadReason(j)) return null;
+    return { employerType: j.employerType, sponsor: sp, route: abroadRoute(j) };
   }
-  // Germany: how someone from outside the EU could take the job, or '' when the advert gives no opening.
-  //  - 'visa support': the advert offers visa support, relocation or the Blue Card;
-  //  - 'opportunity card': it welcomes holders of the Opportunity Card (Chancenkarte), which lets job seekers come to
-  //    Germany for up to a year to look for work, with trial work and part-time work allowed;
-  //  - 'blue card possible' (.NET and QA only): the advert is in English, a sign of an international team; a skilled
-  //    job offer at the Blue Card salary is enough for the visa, so it's worth asking.
+  // How someone moving from the UK could take an Irish, German or Dutch job, or '' when nothing shows it's open to them:
+  //  - 'register': Ireland, an employer with employment permits issued this year or last (it has hired from abroad);
+  //    Netherlands, an IND recognised sponsor (it can bring in highly skilled migrants);
+  //  - 'relocation' (Ireland): the advert offers relocation, so moving from the UK is possible;
+  //  - 'visa support': the advert offers visa sponsorship, visa support, relocation or the Blue Card;
+  //  - 'opportunity card' (Germany): it welcomes holders of the Opportunity Card (Chancenkarte), which lets job seekers
+  //    come to Germany for up to a year to look for work, with trial work and part-time work allowed;
+  //  - 'blue card possible' (Germany, Netherlands; .NET and QA): the advert is in English, a sign of an international
+  //    team. A qualifying job offer is enough for an EU Blue Card (in the Netherlands without a recognised sponsor).
+  // Agencies count only with visa support or relocation, since their client isn't named.
   const CHANCENKARTE = /chancenkarte|opportunity\s+card/i;
-  const EN_WORDS = /\b(?:the|and|you|your|with|our|will|we|for|are)\b/gi, DE_WORDS = /\b(?:und|die|der|das|mit|wir|sie|für|bei|ist|du|deine?)\b/gi;
-  const inEnglish = text => (text.match(EN_WORDS) || []).length > 1.5 * (text.match(DE_WORDS) || []).length + 10;
-  function germanyRoute(j) {
-    const text = plainText(j.description);
-    if (j.sponsorship === 'offered' || sponsorshipSignal(text) === 'offered') return 'visa support';
-    if (CHANCENKARTE.test(text + ' ' + j.title)) return 'opportunity card';
-    if (j.category !== 'care' && inEnglish(text)) return 'blue card possible';
+  const EN_WORDS = /\b(?:the|and|you|your|with|our|will|we|for|are)\b/gi, LOCAL_WORDS = /\b(?:und|die|der|das|mit|wir|sie|für|bei|ist|du|deine?|een|het|en|van|voor|je|jij|wij|zijn|met)\b/gi;
+  const inEnglish = text => (text.match(EN_WORDS) || []).length > 1.5 * (text.match(LOCAL_WORDS) || []).length + 10;
+  function abroadRoute(j) {
+    const text = plainText(j.description), agency = j.employerType === 'Agency' || SM.isAgency(j.company);
+    if (j.sponsor && !agency) return 'register';
+    if (j.sponsorship === 'offered' || sponsorshipSignal(text) === 'offered') return j.country === 'IE' && /relocat/i.test(text) ? 'relocation' : 'visa support';
+    if (agency) return '';
+    if (j.country === 'DE' && CHANCENKARTE.test(text + ' ' + j.title)) return 'opportunity card';
+    if ((j.country === 'DE' || j.country === 'NL') && j.category !== 'care' && inEnglish(text)) return 'blue card possible';
     return '';
   }
+  const germanyRoute = abroadRoute;
   // Why an Irish, German or Dutch job doesn't fit, or '' when it does (used again by finalize-jobs.js on stored jobs).
   function abroadReason(j) {
-    const text = plainText(j.description), offered = j.sponsorship === 'offered' || sponsorshipSignal(text) === 'offered';
+    const text = plainText(j.description);
     if (NO_SPONSOR.test(text)) return 'advert rules out sponsorship';
     if (HOME_ONLY.test(text)) return 'only for people already living or allowed to work there';
-    if (j.country === 'DE') return germanyRoute(j) ? '' : 'no visa support, Opportunity Card or English-language advert';
-    if (j.employerType === 'Agency' || SM.isAgency(j.company)) return offered ? '' : 'agency advert without sponsorship';
-    if (j.employerType && !j.sponsor) return j.country === 'IE' ? 'no Irish employment permits issued to this employer' : 'not an IND recognised sponsor';
-    return '';
+    if (abroadRoute(j)) return '';
+    return { IE: 'no Irish work permits issued and no relocation offered', NL: 'not an IND sponsor, no visa support and not an English-language advert',
+      DE: 'no visa support, Opportunity Card or English-language advert' }[j.country] || 'no route for someone moving from the UK';
   }
 
   // Runs the searches and reads each candidate advert. http(url) -> Promise<string>; onProgress({ step, done, total, found }).
@@ -267,7 +273,7 @@
       // Read adverts only from employers that can qualify: UK licensed sponsors, Irish permit holders, Dutch recognised
       // sponsors, any German employer, and agencies (all judged on the advert as well).
       const ranked = [...cards.values()].map(c => ({ c, known: !SM.isAgency(c.company) && !!(registers[group.country] && registers[group.country](c.company)) }))
-        .filter(x => group.country === 'DE' || x.known || SM.isAgency(x.c.company))
+        .filter(x => group.country !== 'UK' || x.known || SM.isAgency(x.c.company))
         .sort((a, b) => b.known - a.known).slice(0, maxDetails);
       for (const { c } of ranked) {
         if (stop()) break;
@@ -283,7 +289,7 @@
   }
 
   const api = { COUNTRIES, QUERIES, queries, roleOk, levelOf, NO_SPONSOR, YES_SPONSOR, sponsorshipSignal, plainText, sanitise, parseSalary,
-    ukSponsors, intlSponsors, intlName, skilledWorkerA, likelihood, HOME_ONLY, abroadReason, germanyRoute, CHANCENKARTE, UK_THRESHOLD, searchUrl, detailUrl, parseSearch, parseJob, sponsorFor, collect };
+    ukSponsors, intlSponsors, intlName, skilledWorkerA, likelihood, HOME_ONLY, abroadReason, abroadRoute, germanyRoute, CHANCENKARTE, UK_THRESHOLD, searchUrl, detailUrl, parseSearch, parseJob, sponsorFor, collect };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.JobSources = api;
 })(typeof window !== 'undefined' ? window : globalThis);

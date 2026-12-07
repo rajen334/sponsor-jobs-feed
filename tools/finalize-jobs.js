@@ -12,7 +12,7 @@
 //    copies the summary into meta.evidence, which the app's sponsorship likelihood uses.
 const fs = require('fs');
 const path = require('path');
-const { key } = require('./sponsor-match');
+const { key, isAgency } = require('./sponsor-match');
 const F = require('./job-filters');
 const C = require('./care-filters');
 const S = require('../web/sources');
@@ -106,7 +106,7 @@ let withSite = 0;
 for (const j of data.jobs) {
   const size = sizeOf(j.company);
   if (size) j.companySize = size; else delete j.companySize;
-  j.employerType = j.employerType || (j.sponsor ? 'Direct' : 'Agency');
+  j.employerType = isAgency(j.company) ? 'Agency' : j.employerType || (j.sponsor ? 'Direct' : 'Agency');
   if (j.category === 'care') { j.level = 'Care'; j.careKind = j.nhs ? C.nhsKind(j.title) : C.careKind(j.title); }
   else {
     j.level = F.levelOf(j.title); j.sponsorship = F.sponsorshipSignal(F.plainText(j.description));
