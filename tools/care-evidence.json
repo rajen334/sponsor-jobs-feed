@@ -4,31 +4,31 @@
    "name": "Creative Support Limited",
    "licensed": true,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "jlkare support": {
    "name": "JLKare and Support Limited",
    "licensed": true,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "strode park foundation": {
    "name": "Strode Park Foundation",
    "licensed": true,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "riverside": {
    "name": "THE RIVERSIDE GROUP LTD",
    "licensed": true,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "excelcare": {
    "name": "Excelcare Holdings",
    "licensed": true,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "brook street": {
    "name": "Brook Street",
@@ -58,7 +58,7 @@
    "name": "Hartley Home Care Limited",
    "licensed": true,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-10-27"
+   "lastChecked": "2026-12-07"
   },
   "kent county council": {
    "name": "Kent County Council",
@@ -76,7 +76,7 @@
    "name": "Barchester Healthcare",
    "licensed": true,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "avocet trust": {
    "name": "Avocet Trust",
@@ -94,25 +94,25 @@
    "name": "Avenues Group",
    "licensed": true,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "forward trust": {
    "name": "The Forward Trust",
    "licensed": true,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "nottingham community housing association": {
    "name": "Nottingham Community Housing Association",
    "licensed": true,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "hcrg care": {
    "name": "HCRG Care Limited",
    "licensed": true,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "cvs": {
    "name": "CVS Group Plc",
@@ -124,7 +124,7 @@
    "name": "Venture-People Limited",
    "licensed": true,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "northumberland county council": {
    "name": "Northumberland County Council",
@@ -142,31 +142,32 @@
    "name": "Gemini 11 Ltd T/A Gemini People",
    "licensed": false,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "bidex recruitment": {
    "name": "BIDEX RECRUITMENT SERVICES LTD",
    "licensed": false,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "randstad care": {
    "name": "Randstad Care",
    "licensed": false,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07",
+   "lastSponsoredAdvert": "2026-10-23"
   },
   "priority recruitment": {
    "name": "Priority Recruitment",
    "licensed": false,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "yourrecruit": {
    "name": "YourRecruit",
    "licensed": false,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "seva care": {
    "name": "Seva Care (Respite and Residential Services) Limited",
@@ -184,7 +185,7 @@
    "name": "MAPLEWOOD RECRUITMENT",
    "licensed": false,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "anderson wright consulting": {
    "name": "Anderson Wright Consulting Ltd",
@@ -209,7 +210,7 @@
    "name": "MD2 Recruitment Ltd",
    "licensed": false,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "prestige staffing training": {
    "name": "Prestige Staffing and Training Group Ltd",
@@ -221,7 +222,7 @@
    "name": "Prospero Health & Social Care",
    "licensed": false,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "coburg banks": {
    "name": "Coburg Banks Limited",
@@ -233,7 +234,7 @@
    "name": "Academics",
    "licensed": false,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "carebrix solutions": {
    "name": "CAREBRIX SOLUTIONS LTD",
@@ -263,19 +264,19 @@
    "name": "Medgen Ltd",
    "licensed": false,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "appcastenterprise": {
    "name": "Appcastenterprise",
    "licensed": false,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "your care recruitment": {
    "name": "Your Care Recruitment Ltd",
    "licensed": false,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-10-27"
+   "lastChecked": "2026-12-07"
   },
   "tl recruitment solutions": {
    "name": "TL RECRUITMENT SOLUTIONS LTD",
@@ -287,13 +288,13 @@
    "name": "Avon Search & Selection Ltd",
    "licensed": false,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "nurse seekers": {
    "name": "Nurse Seekers",
    "licensed": false,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "medisure locums": {
    "name": "Medisure Locums Ltd t/a Medisure GP's",
@@ -305,13 +306,13 @@
    "name": "Operations Resources",
    "licensed": false,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "reed": {
    "name": "Reed",
    "licensed": false,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "ppr social care": {
    "name": "PPR Social Care",
@@ -329,7 +330,7 @@
    "name": "Purple Rocket",
    "licensed": false,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-10-26"
+   "lastChecked": "2026-12-07"
   },
   "aspire people": {
    "name": "Aspire People Limited",
@@ -347,13 +348,13 @@
    "name": "Educare Recruitment",
    "licensed": false,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "dg partnership": {
    "name": "DG Partnership Ltd",
    "licensed": false,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-10-26"
+   "lastChecked": "2026-12-07"
   },
   "templewood recruitment": {
    "name": "TEMPLEWOOD RECRUITMENT LTD",
@@ -371,13 +372,13 @@
    "name": "CTS Recruitment LTD",
    "licensed": false,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-10-26"
+   "lastChecked": "2026-12-07"
   },
   "consula": {
    "name": "Consula Group LTD",
    "licensed": false,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-10-26"
+   "lastChecked": "2026-12-07"
   },
   "khr recruitment specialists": {
    "name": "KHR Recruitment Specialists",
@@ -419,31 +420,31 @@
    "name": "Seven Resourcing",
    "licensed": false,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "connaught resourcing": {
    "name": "Connaught Resourcing",
    "licensed": false,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "ador resourcing": {
    "name": "Ador Resourcing",
    "licensed": false,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "workforce personnel": {
    "name": "WorkForce Personnel",
    "licensed": false,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "housing plus": {
    "name": "The Housing Plus Group Limited",
    "licensed": true,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "ccs homecare": {
    "name": "CCS Homecare Services",
@@ -461,7 +462,7 @@
    "name": "Resilience Personnel Ltd",
    "licensed": true,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "u i care": {
    "name": "U&I Care Limited",
@@ -521,7 +522,7 @@
    "name": "Clover Care Group Limited",
    "licensed": true,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "partnership recruiting": {
    "name": "Partnership Recruiting",
@@ -539,7 +540,7 @@
    "name": "ReachOut24 Healthcare Ltd",
    "licensed": true,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "onpoint care recruitment": {
    "name": "Onpoint Care Recruitment Ltd",
@@ -557,8 +558,8 @@
    "name": "CARE OUTLOOK LTD",
    "licensed": true,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-10-30",
-   "lastSponsoredAdvert": "2026-10-02"
+   "lastChecked": "2026-12-07",
+   "lastSponsoredAdvert": "2026-11-12"
   },
   "hamberley care management": {
    "name": "Hamberley Care Management (FV) Limited",
@@ -600,7 +601,7 @@
    "name": "CareTech Holdings Limited",
    "licensed": true,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "action on disability": {
    "name": "Action on Disability",
@@ -612,7 +613,7 @@
    "name": "Look Ahead Care and Support Ltd",
    "licensed": true,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "kerry collins recruitment": {
    "name": "Kerry Collins Recruitment Limited",
@@ -648,13 +649,13 @@
    "name": "A Star Care Agency Ltd",
    "licensed": false,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "pure care recruitment": {
    "name": "Pure Care Recruitment",
    "licensed": false,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "network healthcare": {
    "name": "NETWORK HEALTHCARE (KENT) LTD",
@@ -715,13 +716,13 @@
    "name": "Spire Healthcare Ltd",
    "licensed": true,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "exemplar health care": {
    "name": "Exemplar Health Care",
    "licensed": true,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "autism east midlands": {
    "name": "Autism East Midlands",
@@ -817,19 +818,19 @@
    "name": "The Betsi Cadwaladr University Health Board",
    "licensed": true,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-11-01"
+   "lastChecked": "2026-12-07"
   },
   "b braun avitum": {
    "name": "B.Braun Avitum UK Ltd",
    "licensed": true,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-11-01"
+   "lastChecked": "2026-12-07"
   },
   "nhs tayside": {
    "name": "NHS Tayside",
    "licensed": true,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-11-01"
+   "lastChecked": "2026-12-07"
   },
   "nhs lothian": {
    "name": "NHS Lothian",
@@ -841,37 +842,37 @@
    "name": "NHS Fife",
    "licensed": true,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-11-01"
+   "lastChecked": "2026-12-07"
   },
   "nhs highland": {
    "name": "NHS Highland",
    "licensed": true,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-11-01"
+   "lastChecked": "2026-12-07"
   },
   "nhs lanarkshire": {
    "name": "NHS Lanarkshire",
    "licensed": true,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "nhs forth valley": {
    "name": "NHS Forth Valley",
    "licensed": true,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-11-01"
+   "lastChecked": "2026-12-07"
   },
   "nhs greater glasgow clyde": {
    "name": "NHS Greater Glasgow and Clyde",
    "licensed": true,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-11-01"
+   "lastChecked": "2026-12-07"
   },
   "nhs grampian": {
    "name": "NHS Grampian",
    "licensed": true,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-11-01"
+   "lastChecked": "2026-12-07"
   },
   "nhs ayrshire arran": {
    "name": "NHS Ayrshire and Arran",
@@ -883,7 +884,7 @@
    "name": "NHS Shetland",
    "licensed": true,
    "firstSeen": "2026-10-26",
-   "lastChecked": "2026-11-01"
+   "lastChecked": "2026-12-07"
   },
   "disability action yorkshire": {
    "name": "Disability Action - Yorkshire",
@@ -913,7 +914,7 @@
    "name": "Dalesview Partnership Ltd",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "four leaf recruitment": {
    "name": "Four Leaf Recruitment",
@@ -955,7 +956,7 @@
    "name": "Stonewater Limited",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "hertfordshire partnership university nhs foundation trust": {
    "name": "Hertfordshire Partnership University NHS Foundation Trust",
@@ -968,7 +969,7 @@
    "name": "Cheshire & Wirral Partnership NHS Foundation Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-11-01"
+   "lastChecked": "2026-12-07"
   },
   "maximus": {
    "name": "MAXIMUS UK Services Ltd",
@@ -998,7 +999,7 @@
    "name": "Optical Express Limited",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "hc one": {
    "name": "HC-One Limited",
@@ -1016,7 +1017,7 @@
    "name": "UNITED RECRUITMENT SYSTEM LTD",
    "licensed": false,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "crown recruits": {
    "name": "CROWN RECRUITS",
@@ -1184,7 +1185,7 @@
    "name": "Hoop Recruitment",
    "licensed": false,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "millennium staffing": {
    "name": "Millennium Staffing Limited",
@@ -1346,13 +1347,13 @@
    "name": "Frontier Consulting",
    "licensed": false,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "midlands partnership nhs foundation trust": {
    "name": "Midlands Partnership NHS Foundation Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-11-01"
+   "lastChecked": "2026-12-07"
   },
   "worcestershire acute hospitals nhs trust": {
    "name": "Worcestershire Acute Hospitals NHS Trust",
@@ -1364,14 +1365,14 @@
    "name": "Dorset HealthCare University NHS Foundation Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-11-01",
+   "lastChecked": "2026-12-07",
    "lastSponsoredAdvert": "2026-10-27"
   },
   "kent medway mental health nhs trust": {
    "name": "Kent & Medway Mental Health NHS Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-11-01"
+   "lastChecked": "2026-12-07"
   },
   "inclusion": {
    "name": "Inclusion International",
@@ -1389,19 +1390,19 @@
    "name": "Lincolnshire Community Health Services NHS Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "hampshire isle wight healthcare nhs foundation trust": {
    "name": "Hampshire and Isle of Wight Healthcare NHS Foundation Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-11-01"
+   "lastChecked": "2026-12-07"
   },
   "torbay south devon nhs foundation trust": {
    "name": "Torbay and South Devon NHS Foundation Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-11-01"
+   "lastChecked": "2026-12-07"
   },
   "northern lincolnshire goole nhs foundation trust": {
    "name": "Northern Lincolnshire & Goole NHS Foundation Trust",
@@ -1420,19 +1421,19 @@
    "name": "Spectrum Community Health CIC",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-11-01"
+   "lastChecked": "2026-12-07"
   },
   "east kent hospitals university nhs foundation trust": {
    "name": "East Kent Hospitals University NHS Foundation Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-10-27"
+   "lastChecked": "2026-12-07"
   },
   "royal devon university healthcare nhs foundation trust": {
    "name": "Royal Devon University Healthcare NHS Foundation Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-11-01"
+   "lastChecked": "2026-12-07"
   },
   "university hospitals coventry warwickshire nhs trust": {
    "name": "UNIVERSITY HOSPITALS COVENTRY AND WARWICKSHIRE NHS TRUST",
@@ -1450,13 +1451,13 @@
    "name": "Isle of Wight NHS Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-11-01"
+   "lastChecked": "2026-12-07"
   },
   "surrey borders partnership nhs foundation trust": {
    "name": "Surrey & Borders Partnership NHS Foundation Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-11-01"
+   "lastChecked": "2026-12-07"
   },
   "navigo health social care cic": {
    "name": "NAViGO Health and Social Care CIC",
@@ -1468,13 +1469,13 @@
    "name": "Rotherham Doncaster and South Humber NHS Foundation Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-10-27"
+   "lastChecked": "2026-12-07"
   },
   "gateshead health nhs foundation trust": {
    "name": "Gateshead Health NHS Foundation Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-11-01"
+   "lastChecked": "2026-12-07"
   },
   "royal wolverhampton nhs trust": {
    "name": "The Royal Wolverhampton NHS Trust",
@@ -1492,13 +1493,13 @@
    "name": "South Tees Hospital NHS Foundation Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-11-01"
+   "lastChecked": "2026-12-07"
   },
   "oxford university hospitals nhs trust": {
    "name": "Oxford University Hospitals NHS Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "oxford health nhs foundation trust": {
    "name": "Oxford Health NHS Foundation Trust",
@@ -1516,27 +1517,27 @@
    "name": "Wirral University Teaching Hospitals NHS Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-11-01"
+   "lastChecked": "2026-12-07"
   },
   "sherwood forest hospitals nhs foundation trust": {
    "name": "Sherwood Forest Hospitals NHS Foundation Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-11-01",
-   "lastSponsoredAdvert": "2026-10-30"
+   "lastChecked": "2026-12-07",
+   "lastSponsoredAdvert": "2026-12-07"
   },
   "devon partnership nhs trust": {
    "name": "Devon Partnership NHS Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-11-01",
-   "lastSponsoredAdvert": "2026-10-28"
+   "lastChecked": "2026-12-07",
+   "lastSponsoredAdvert": "2026-12-07"
   },
   "cornwall partnership nhs foundation trust": {
    "name": "Cornwall Partnership NHS Foundation Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-11-01"
+   "lastChecked": "2026-12-07"
   },
   "berkshire healthcare nhs foundation trust": {
    "name": "Berkshire Healthcare NHS Foundation Trust",
@@ -1548,13 +1549,13 @@
    "name": "Liverpool University Hospitals NHS Foundation Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-11-01"
+   "lastChecked": "2026-12-07"
   },
   "leicestershire partnership nhs trust": {
    "name": "Leicestershire Partnership NHS Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-11-01"
+   "lastChecked": "2026-12-07"
   },
   "north tees hartlepool nhs foundation trust": {
    "name": "North Tees and Hartlepool NHS Foundation Trust",
@@ -1566,8 +1567,8 @@
    "name": "Mersey Care NHS Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-11-01",
-   "lastSponsoredAdvert": "2026-10-23"
+   "lastChecked": "2026-12-07",
+   "lastSponsoredAdvert": "2026-11-30"
   },
   "nottinghamshire healthcare nhs foundation trust": {
    "name": "Nottinghamshire Healthcare NHS Foundation Trust",
@@ -1586,19 +1587,19 @@
    "name": "TEES, ESK & WEAR VALLEYS NHS TRUST",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-11-01"
+   "lastChecked": "2026-12-07"
   },
   "herefordshire worcestershire health care nhs trust": {
    "name": "Herefordshire and Worcestershire Health and Care NHS Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-11-01"
+   "lastChecked": "2026-12-07"
   },
   "wirral community health care nhs foundation trust": {
    "name": "Wirral Community Health and Care NHS Foundation Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "medway nhs foundation trust": {
    "name": "Medway NHS Foundation Trust",
@@ -1616,14 +1617,14 @@
    "name": "Somerset NHS Foundation Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-11-01"
+   "lastChecked": "2026-12-07"
   },
   "north cumbria integrated care nhs foundation trust": {
    "name": "North Cumbria Integrated Care NHS Foundation Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-11-01",
-   "lastSponsoredAdvert": "2026-10-29"
+   "lastChecked": "2026-12-07",
+   "lastSponsoredAdvert": "2026-11-30"
   },
   "university hospitals morecambe bay nhs foundation trust": {
    "name": "University Hospitals of Morecambe Bay NHS Foundation Trust",
@@ -1635,7 +1636,7 @@
    "name": "Oxleas NHS Foundation Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-11-01"
+   "lastChecked": "2026-12-07"
   },
   "essex partnership university nhs foundation trust": {
    "name": "Essex Partnership University NHS Foundation Trust",
@@ -1647,7 +1648,7 @@
    "name": "THE PRINCESS ALEXANDRA HOSPITAL NHS TRUST",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-11-01"
+   "lastChecked": "2026-12-07"
   },
   "public health wales nhs trust": {
    "name": "Public Health Wales NHS Trust",
@@ -1659,13 +1660,13 @@
    "name": "Shropshire Community Health NHS Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-11-01"
+   "lastChecked": "2026-12-07"
   },
   "aneurin bevan university health board": {
    "name": "Aneurin Bevan University Health Board",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-11-01"
+   "lastChecked": "2026-12-07"
   },
   "leeds teaching hospitals nhs trust": {
    "name": "Leeds Teaching Hospitals NHS Trust",
@@ -1683,7 +1684,7 @@
    "name": "Wye Valley NHS Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-11-01"
+   "lastChecked": "2026-12-07"
   },
   "university hospitals birmingham nhs foundation trust": {
    "name": "University Hospitals Birmingham NHS Foundation Trust",
@@ -1702,25 +1703,25 @@
    "name": "Stockport NHS Foundation Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-11-01"
+   "lastChecked": "2026-12-07"
   },
   "gloucestershire health care nhs foundation trust": {
    "name": "GLoucestershire Health and Care NHS Foundation Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-11-01"
+   "lastChecked": "2026-12-07"
   },
   "north west anglia nhs foundation trust": {
    "name": "North West Anglia NHS Foundation Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "mersey west lancashire teaching hospitals nhs trust": {
    "name": "Mersey and West Lancashire Teaching Hospitals NHS Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-11-01"
+   "lastChecked": "2026-12-07"
   },
   "lancashire south cumbria nhs foundation trust": {
    "name": "Lancashire and South Cumbria NHS Foundation Trust",
@@ -1732,13 +1733,13 @@
    "name": "Leeds and York Partnership NHS Foundation Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-11-01"
+   "lastChecked": "2026-12-07"
   },
   "buckinghamshire healthcare nhs trust": {
    "name": "Buckinghamshire Healthcare NHS Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-11-01"
+   "lastChecked": "2026-12-07"
   },
   "salisbury nhs foundation trust": {
    "name": "Salisbury NHS Foundation Trust",
@@ -1768,19 +1769,19 @@
    "name": "North London NHS Foundation Trust (NLFT)",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-11-01"
+   "lastChecked": "2026-12-07"
   },
   "blackpool teaching hospitals nhs foundation trust": {
    "name": "Blackpool Teaching Hospitals NHS Foundation Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-11-01"
+   "lastChecked": "2026-12-07"
   },
   "harrogate district nhs foundation trust": {
    "name": "Harrogate & District NHS Foundation Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-11-01"
+   "lastChecked": "2026-12-07"
   },
   "kent community health nhs foundation trust": {
    "name": "Kent Community Health NHS Foundation Trust",
@@ -1798,13 +1799,13 @@
    "name": "Marie Curie",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-11-01"
+   "lastChecked": "2026-12-07"
   },
   "county durham darlington nhs foundation trust": {
    "name": "County Durham and Darlington NHS Foundation Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-11-01"
+   "lastChecked": "2026-12-07"
   },
   "university hospitals leicester nhs trust": {
    "name": "University Hospitals of Leicester NHS Trust",
@@ -1816,25 +1817,25 @@
    "name": "Mid and South Essex NHS Foundation Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-11-01"
+   "lastChecked": "2026-12-07"
   },
   "central north west london nhs foundation trust": {
    "name": "Central and North West London NHS Foundation Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "portsmouth hospitals university nhs trust": {
    "name": "Portsmouth Hospitals University NHS Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-11-01"
+   "lastChecked": "2026-12-07"
   },
   "imperial college healthcare nhs trust": {
    "name": "Imperial College Healthcare NHS Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-11-01"
+   "lastChecked": "2026-12-07"
   },
   "east cheshire nhs trust": {
    "name": "East Cheshire NHS Trust",
@@ -1846,8 +1847,8 @@
    "name": "Manchester University NHS Foundation Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-10-30",
-   "lastSponsoredAdvert": "2026-10-27"
+   "lastChecked": "2026-12-07",
+   "lastSponsoredAdvert": "2026-12-07"
   },
   "royal orthopaedic hospital nhs foundation trust": {
    "name": "The Royal Orthopaedic Hospital NHS Foundation Trust",
@@ -1859,7 +1860,7 @@
    "name": "Humber Teaching NHS Foundation Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-11-01",
+   "lastChecked": "2026-12-07",
    "lastSponsoredAdvert": "2026-10-28"
   },
   "pennine care nhs foundation trust": {
@@ -1884,13 +1885,13 @@
    "name": "Northumbria Healthcare NHS Foundation Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-11-01"
+   "lastChecked": "2026-12-07"
   },
   "invicta health cic": {
    "name": "Invicta Health CIC",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-10-27"
+   "lastChecked": "2026-12-07"
   },
   "derbyshire community health nhs trust": {
    "name": "Derbyshire Community Health Services NHS Trust",
@@ -1921,13 +1922,13 @@
    "name": "Livewell Southwest (CIC)",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-11-01"
+   "lastChecked": "2026-12-07"
   },
   "village surgery": {
    "name": "The Village Surgery",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-11-01"
+   "lastChecked": "2026-12-07"
   },
   "norfolk suffolk nhs foundation trust": {
    "name": "Norfolk and Suffolk NHS Foundation Trust",
@@ -1957,7 +1958,8 @@
    "name": "Royal Cornwall Hospitals NHS Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07",
+   "lastSponsoredAdvert": "2026-12-01"
   },
   "south central ambulance service nhs foundation trust": {
    "name": "South Central Ambulance Service NHS Foundation Trust",
@@ -2005,13 +2007,14 @@
    "name": "Bristol NHS Foundation Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07",
+   "lastSponsoredAdvert": "2026-11-26"
   },
   "royal berkshire nhs foundation trust": {
    "name": "Royal Berkshire NHS Foundation Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "black country healthcare nhs foundation trust": {
    "name": "Black Country Healthcare NHS Foundation Trust",
@@ -2029,19 +2032,19 @@
    "name": "Leeds Community Healthcare NHS Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "northern care alliance nhs foundation trust": {
    "name": "Northern Care Alliance NHS Foundation Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-11-01"
+   "lastChecked": "2026-12-07"
   },
   "calderdale huddersfield nhs foundation trust": {
    "name": "Calderdale and Huddersfield NHS Foundation Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "milton keynes university hospital nhs foundation trust": {
    "name": "Milton Keynes University Hospital NHS Foundation Trust",
@@ -2053,7 +2056,7 @@
    "name": "East London NHS Foundation Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-11-01"
+   "lastChecked": "2026-12-07"
   },
   "east coast community healthcare cic": {
    "name": "East Coast Community Healthcare CIC",
@@ -2077,7 +2080,7 @@
    "name": "University Hospital Southampton NHS Foundation Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "hillingdon hospitals nhs foundation trust": {
    "name": "The Hillingdon Hospitals NHS Foundation Trust",
@@ -2095,7 +2098,7 @@
    "name": "Frimley Health NHS Foundation Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "devon county council": {
    "name": "Devon County Council",
@@ -2113,7 +2116,7 @@
    "name": "Dorset County Hospital NHS Foundation Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "london north west university healthcare nhs trust": {
    "name": "London North West University Healthcare NHS Trust",
@@ -2125,7 +2128,7 @@
    "name": "East Sussex Healthcare NHS Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "united lincolnshire hospitals nhs trust": {
    "name": "United Lincolnshire Hospitals NHS Trust",
@@ -2137,7 +2140,7 @@
    "name": "The Royal Marsden NHS Foundation Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-11-01"
+   "lastChecked": "2026-12-07"
   },
   "northamptonshire healthcare nhs foundation trust": {
    "name": "Northamptonshire Healthcare NHS Foundation Trust",
@@ -2199,13 +2202,13 @@
    "name": "University Hospitals of Derby and Burton NHS Foundation Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "tameside glossop integrated care nhs foundation trust": {
    "name": "Tameside & Glossop Integrated Care NHS Foundation Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "hampshire hospitals nhs foundation trust": {
    "name": "Hampshire Hospitals NHS Foundation Trust",
@@ -2217,19 +2220,19 @@
    "name": "Dartford and Gravesham NHS Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-11-01"
+   "lastChecked": "2026-12-07"
   },
   "rotherham nhs foundation trust": {
    "name": "The Rotherham NHS Foundation Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-10-27"
+   "lastChecked": "2026-12-07"
   },
   "gloucestershire hospitals nhs foundation trust": {
    "name": "Gloucestershire Hospitals NHS Foundation Trust",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "b braun medical": {
    "name": "B. Braun Medical UK Ltd",
@@ -2253,7 +2256,7 @@
    "name": "NHS Western Isles",
    "licensed": true,
    "firstSeen": "2026-10-27",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "national waiting times centre board": {
    "name": "National Waiting Times Centre Board",
@@ -2266,7 +2269,7 @@
    "name": "Belfast Central Mission",
    "licensed": true,
    "firstSeen": "2026-10-30",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "iris recruitment": {
    "name": "IRIS Recruitment",
@@ -2278,13 +2281,13 @@
    "name": "Heart of England Mencap",
    "licensed": true,
    "firstSeen": "2026-10-30",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "hertfordshire county council": {
    "name": "Hertfordshire County Council",
    "licensed": true,
    "firstSeen": "2026-10-30",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "prospero teaching": {
    "name": "Prospero Teaching",
@@ -2398,7 +2401,7 @@
    "name": "Red Sector Recruitment Limited",
    "licensed": false,
    "firstSeen": "2026-10-30",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "greys specialist recruitment": {
    "name": "Greys Specialist Recruitment",
@@ -2458,7 +2461,7 @@
    "name": "South West Yorkshire Partnership NHS Foundation Trust",
    "licensed": true,
    "firstSeen": "2026-10-30",
-   "lastChecked": "2026-10-30"
+   "lastChecked": "2026-12-07"
   },
   "barking havering redbridge university hospitals nhs trust": {
    "name": "Barking Havering and Redbridge University Hospitals NHS Trust",
@@ -2489,7 +2492,207 @@
    "licensed": true,
    "firstSeen": "2026-10-30",
    "lastChecked": "2026-10-30"
+  },
+  "crossreach": {
+   "name": "CrossReach",
+   "licensed": true,
+   "firstSeen": "2026-12-07",
+   "lastChecked": "2026-12-07"
+  },
+  "prime years healthcare staffing": {
+   "name": "Prime Years Healthcare Staffing",
+   "licensed": false,
+   "firstSeen": "2026-12-07",
+   "lastChecked": "2026-12-07"
+  },
+  "inclusion independence": {
+   "name": "inclusion Independence limited",
+   "licensed": true,
+   "firstSeen": "2026-12-07",
+   "lastChecked": "2026-12-07"
+  },
+  "witherslack": {
+   "name": "Witherslack Group Limited",
+   "licensed": true,
+   "firstSeen": "2026-12-07",
+   "lastChecked": "2026-12-07"
+  },
+  "bright futures care": {
+   "name": "Bright Futures Care Limited",
+   "licensed": true,
+   "firstSeen": "2026-12-07",
+   "lastChecked": "2026-12-07"
+  },
+  "health vision": {
+   "name": "Health Vision UK Ltd",
+   "licensed": true,
+   "firstSeen": "2026-12-07",
+   "lastChecked": "2026-12-07"
+  },
+  "turning point": {
+   "name": "Turning Point",
+   "licensed": true,
+   "firstSeen": "2026-12-07",
+   "lastChecked": "2026-12-07"
+  },
+  "asd unique": {
+   "name": "ASD Unique Services LLP",
+   "licensed": true,
+   "firstSeen": "2026-12-07",
+   "lastChecked": "2026-12-07"
+  },
+  "insignia healthcare": {
+   "name": "INSIGNIA HEALTHCARE GROUP LTD",
+   "licensed": true,
+   "firstSeen": "2026-12-07",
+   "lastChecked": "2026-12-07"
+  },
+  "home instead": {
+   "name": "Home Instead UK Ltd",
+   "licensed": true,
+   "firstSeen": "2026-12-07",
+   "lastChecked": "2026-12-07",
+   "lastSponsoredAdvert": "2026-11-20"
+  },
+  "kisharon langdon": {
+   "name": "Kisharon Langdon",
+   "licensed": true,
+   "firstSeen": "2026-12-07",
+   "lastChecked": "2026-12-07"
+  },
+  "all care": {
+   "name": "All Care (South Wales)",
+   "licensed": true,
+   "firstSeen": "2026-12-07",
+   "lastChecked": "2026-12-07"
+  },
+  "ranger home care": {
+   "name": "Ranger Home Care",
+   "licensed": true,
+   "firstSeen": "2026-12-07",
+   "lastChecked": "2026-12-07"
+  },
+  "akari care": {
+   "name": "Akari Care Limited",
+   "licensed": true,
+   "firstSeen": "2026-12-07",
+   "lastChecked": "2026-12-07"
+  },
+  "optalis": {
+   "name": "Optalis Ltd",
+   "licensed": true,
+   "firstSeen": "2026-12-07",
+   "lastChecked": "2026-12-07"
+  },
+  "quickline recruitment": {
+   "name": "Quickline Recruitment",
+   "licensed": false,
+   "firstSeen": "2026-12-07",
+   "lastChecked": "2026-12-07"
+  },
+  "lj recruitment": {
+   "name": "LJ Recruitment",
+   "licensed": false,
+   "firstSeen": "2026-12-07",
+   "lastChecked": "2026-12-07"
+  },
+  "time recruitment": {
+   "name": "Time Recruitment",
+   "licensed": false,
+   "firstSeen": "2026-12-07",
+   "lastChecked": "2026-12-07"
+  },
+  "sr career solutions": {
+   "name": "SR CAREER SOLUTIONS UK LIMITED",
+   "licensed": false,
+   "firstSeen": "2026-12-07",
+   "lastChecked": "2026-12-07"
+  },
+  "candidate source team": {
+   "name": "Candidate Source - TEAM",
+   "licensed": false,
+   "firstSeen": "2026-12-07",
+   "lastChecked": "2026-12-07"
+  },
+  "classroom recruiters": {
+   "name": "Classroom Recruiters",
+   "licensed": false,
+   "firstSeen": "2026-12-07",
+   "lastChecked": "2026-12-07"
+  },
+  "kingsley healthcare": {
+   "name": "Kingsley Healthcare Limited",
+   "licensed": true,
+   "firstSeen": "2026-12-07",
+   "lastChecked": "2026-12-07"
+  },
+  "resolve recruitment": {
+   "name": "Resolve Recruitment Services",
+   "licensed": false,
+   "firstSeen": "2026-12-07",
+   "lastChecked": "2026-12-07"
+  },
+  "scotnursing medical": {
+   "name": "ScotNursing & medical Services",
+   "licensed": true,
+   "firstSeen": "2026-12-07",
+   "lastChecked": "2026-12-07"
+  },
+  "elwood recruitment": {
+   "name": "Elwood Recruitment Ltd",
+   "licensed": false,
+   "firstSeen": "2026-12-07",
+   "lastChecked": "2026-12-07"
+  },
+  "mcfarlane trust": {
+   "name": "McFarlane Trust Ltd.",
+   "licensed": true,
+   "firstSeen": "2026-12-07",
+   "lastChecked": "2026-12-07"
+  },
+  "ability housing association": {
+   "name": "Ability Housing Association",
+   "licensed": true,
+   "firstSeen": "2026-12-07",
+   "lastChecked": "2026-12-07"
+  },
+  "sheffield teaching hospitals nhs foundation trust": {
+   "name": "Sheffield Teaching Hospitals NHS Foundation Trust",
+   "licensed": true,
+   "firstSeen": "2026-12-07",
+   "lastChecked": "2026-12-07"
+  },
+  "northampton general hospital": {
+   "name": "Northampton General Hospital",
+   "licensed": true,
+   "firstSeen": "2026-12-07",
+   "lastChecked": "2026-12-07"
+  },
+  "east suffolk north essex nhs foundation trust": {
+   "name": "East Suffolk and North Essex NHS Foundation Trust",
+   "licensed": true,
+   "firstSeen": "2026-12-07",
+   "lastChecked": "2026-12-07"
+  },
+  "coventry warwickshire partnership trust": {
+   "name": "Coventry and Warwickshire Partnership Trust",
+   "licensed": true,
+   "firstSeen": "2026-12-07",
+   "lastChecked": "2026-12-07"
+  },
+  "north west ambulance service nhs trust": {
+   "name": "North west Ambulance Service NHS Trust",
+   "licensed": true,
+   "firstSeen": "2026-12-07",
+   "lastChecked": "2026-12-07"
+  },
+  "derbyshire healthcare nhs foundation trust": {
+   "name": "Derbyshire Healthcare NHS Foundation Trust",
+   "licensed": true,
+   "firstSeen": "2026-12-07",
+   "lastChecked": "2026-12-07",
+   "lastSponsoredAdvert": "2026-12-02"
   }
  },
- "updated": "2026-11-01"
+ "updated": "2026-12-07"
 }

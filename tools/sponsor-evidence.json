@@ -4,8 +4,10 @@
   "lastOffered": "2026-09-30"
  },
  "care outlook": {
-  "ids": [],
-  "lastOffered": "2026-10-02"
+  "ids": [
+   "cvl-225828793"
+  ],
+  "lastOffered": "2026-11-12"
  },
  "excelsis healthcare recruitment": {
   "ids": [],
@@ -26,32 +28,46 @@
   "lastOffered": "2026-08-25"
  },
  "sherwood forest hospitals nhs foundation trust": {
-  "ids": [],
-  "lastOffered": "2026-10-30"
+  "ids": [
+   "nhse-C9214-26-00059",
+   "nhse-C9214-26-00033"
+  ],
+  "lastOffered": "2026-12-07"
  },
  "devon partnership nhs trust": {
-  "ids": [],
-  "lastOffered": "2026-10-28"
+  "ids": [
+   "nhse-C9369-26-00077"
+  ],
+  "lastOffered": "2026-12-07"
  },
  "mersey care nhs trust": {
-  "ids": [],
-  "lastOffered": "2026-10-23"
+  "ids": [
+   "nhse-C9350-26-00043"
+  ],
+  "lastOffered": "2026-11-30"
  },
  "nottinghamshire healthcare nhs foundation trust": {
   "ids": [],
   "lastOffered": "2026-10-21"
  },
  "north cumbria integrated care nhs foundation trust": {
-  "ids": [],
-  "lastOffered": "2026-10-29"
+  "ids": [
+   "nhse-C9262-26-00076",
+   "nhse-C9262-26-00047"
+  ],
+  "lastOffered": "2026-11-30"
  },
  "airedale nhs foundation trust": {
   "ids": [],
   "lastOffered": "2026-10-15"
  },
  "manchester university nhs foundation trust": {
-  "ids": [],
-  "lastOffered": "2026-10-27"
+  "ids": [
+   "nhse-C9349-26-00279",
+   "nhse-C9349-26-00263",
+   "nhse-C9349-26-00260"
+  ],
+  "lastOffered": "2026-12-07"
  },
  "humber teaching nhs foundation trust": {
   "ids": [],
@@ -123,5 +139,33 @@
    "li-4490702839"
   ],
   "lastOffered": "2026-11-13"
+ },
+ "randstad care": {
+  "ids": [
+   "reed-57354775"
+  ],
+  "lastOffered": "2026-10-23"
+ },
+ "royal cornwall hospitals nhs trust": {
+  "ids": [],
+  "lastOffered": "2026-12-01"
+ },
+ "bristol nhs foundation trust": {
+  "ids": [
+   "nhse-C9387-26-00111"
+  ],
+  "lastOffered": "2026-11-26"
+ },
+ "home instead": {
+  "ids": [
+   "reed-57594820"
+  ],
+  "lastOffered": "2026-11-20"
+ },
+ "derbyshire healthcare nhs foundation trust": {
+  "ids": [
+   "nhse-C9383-26-00034"
+  ],
+  "lastOffered": "2026-12-02"
  }
 }

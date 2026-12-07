@@ -2656,5 +2656,496 @@
   52.292,
   -1.536
  ],
- "place:west yorkshire|England": null
+ "place:west yorkshire|England": null,
+ "pc:LU7 9GT": [
+  51.828,
+  -0.649
+ ],
+ "pc:BR1 1EY": [
+  51.403,
+  0.015
+ ],
+ "pc:DT1 2JY": [
+  50.713,
+  -2.447
+ ],
+ "pc:NP44 8YN": [
+  51.646,
+  -2.996
+ ],
+ "pc:S5 7AU": [
+  53.41,
+  -1.456
+ ],
+ "pc:W2 1NY": [
+  51.517,
+  -0.174
+ ],
+ "pc:L7 8XP": [
+  53.41,
+  -2.965
+ ],
+ "pc:GL20 5QN": [
+  51.992,
+  -2.152
+ ],
+ "pc:M13 9WL": [
+  53.462,
+  -2.228
+ ],
+ "pc:CW1 3AW": [
+  53.099,
+  -2.454
+ ],
+ "pc:DA2 6PB": [
+  51.446,
+  0.242
+ ],
+ "pc:TQ9 5GH": [
+  50.433,
+  -3.684
+ ],
+ "pc:E2 6BF": [
+  51.525,
+  -0.056
+ ],
+ "pc:E16 1LQ": [
+  51.511,
+  0.016
+ ],
+ "pc:FY8 1PB": [
+  53.744,
+  -3.007
+ ],
+ "pc:PL31 3XD": null,
+ "pc:TA6 4GU": [
+  51.141,
+  -2.974
+ ],
+ "pc:M23 9LT": [
+  53.388,
+  -2.293
+ ],
+ "pc:GL20 5TT": [
+  51.987,
+  -2.165
+ ],
+ "pc:LS12 5SG": [
+  53.782,
+  -1.601
+ ],
+ "pc:PO16 7ER": [
+  50.854,
+  -1.176
+ ],
+ "pc:NN1 5BD": [
+  52.236,
+  -0.884
+ ],
+ "pc:LL18 3AS": [
+  53.327,
+  -3.481
+ ],
+ "pc:WF1 3SP": [
+  53.697,
+  -1.494
+ ],
+ "pc:LL29 7PU": [
+  53.29,
+  -3.721
+ ],
+ "pc:ST16 2AA": [
+  52.804,
+  -2.122
+ ],
+ "pc:OL1 2JH": [
+  53.554,
+  -2.121
+ ],
+ "pc:BA21 4AT": [
+  50.945,
+  -2.635
+ ],
+ "pc:BN27 1BE": [
+  50.864,
+  0.26
+ ],
+ "pc:S40 3HW": [
+  53.221,
+  -1.442
+ ],
+ "pc:DH1 3HU": [
+  54.773,
+  -1.567
+ ],
+ "pc:TQ12 2PF": [
+  50.531,
+  -3.609
+ ],
+ "pc:NP10 8UG": [
+  51.562,
+  -3.037
+ ],
+ "pc:B91 1LE": [
+  52.415,
+  -1.788
+ ],
+ "pc:PR8 6PN": [
+  53.634,
+  -2.979
+ ],
+ "pc:NE61 5TB": [
+  55.214,
+  -1.545
+ ],
+ "pc:DL16 6YJ": [
+  54.711,
+  -1.57
+ ],
+ "pc:TA6 5LX": [
+  51.128,
+  -2.997
+ ],
+ "pc:LL11 2AA": [
+  53.05,
+  -3.001
+ ],
+ "pc:CH7 1PZ": [
+  53.164,
+  -3.151
+ ],
+ "pc:BS10 5NB": [
+  51.495,
+  -2.591
+ ],
+ "pc:SO14 0YG": [
+  50.912,
+  -1.397
+ ],
+ "pc:HP11 2TT": [
+  51.626,
+  -0.753
+ ],
+ "pc:PO6 3LY": [
+  50.85,
+  -1.07
+ ],
+ "pc:TA24 6DF": [
+  51.2,
+  -3.462
+ ],
+ "pc:CF10 2AF": [
+  51.482,
+  -3.179
+ ],
+ "pc:BS2 8BJ": [
+  51.458,
+  -2.597
+ ],
+ "pc:GL53 7AN": [
+  51.892,
+  -2.072
+ ],
+ "pc:TR14 7PW": [
+  50.212,
+  -5.31
+ ],
+ "pc:CA15 2RW": null,
+ "pc:TR13 8DR": [
+  50.092,
+  -5.265
+ ],
+ "pc:CH63 4JY": [
+  53.332,
+  -3.026
+ ],
+ "pc:ST6 7ER": [
+  53.059,
+  -2.192
+ ],
+ "pc:SY11 1GA": [
+  52.863,
+  -3.048
+ ],
+ "pc:TF2 6EU": [
+  52.697,
+  -2.452
+ ],
+ "pc:HU8 0RB": [
+  53.774,
+  -0.287
+ ],
+ "pc:EX32 7EZ": [
+  51.084,
+  -4.053
+ ],
+ "pc:NR25 6DQ": [
+  52.903,
+  1.099
+ ],
+ "oc:SN12": [
+  51.372,
+  -2.136
+ ],
+ "oc:CM1": [
+  51.747,
+  0.458
+ ],
+ "oc:SN25": [
+  51.598,
+  -1.809
+ ],
+ "oc:G40": [
+  55.847,
+  -4.221
+ ],
+ "oc:KT16": [
+  51.382,
+  -0.518
+ ],
+ "place:woodbridge|": [
+  52.093,
+  1.319
+ ],
+ "oc:ME12": [
+  51.422,
+  0.804
+ ],
+ "oc:WV7": [
+  52.636,
+  -2.279
+ ],
+ "oc:TS19": [
+  54.577,
+  -1.343
+ ],
+ "place:thornton-cleveleys|England": null,
+ "place:cleethorpes|": [
+  53.561,
+  -0.03
+ ],
+ "oc:EH11": [
+  55.933,
+  -3.251
+ ],
+ "place:wakefield|": [
+  53.684,
+  -1.498
+ ],
+ "place:plymouth also in other locations|England": null,
+ "oc:PL31": [
+  50.469,
+  -4.723
+ ],
+ "place:chorley|England": [
+  53.654,
+  -2.633
+ ],
+ "oc:SG8": [
+  52.064,
+  -0.015
+ ],
+ "oc:SA4": [
+  51.673,
+  -4.048
+ ],
+ "place:fraserburgh|Scotland": [
+  57.694,
+  -2.005
+ ],
+ "place:lanark|Scotland": [
+  55.674,
+  -3.776
+ ],
+ "place:stephen|Scotland": null,
+ "place:hairmyres|Scotland": [
+  55.758,
+  -4.23
+ ],
+ "place:beckford lodge|Scotland": null,
+ "place:monklands|Scotland": null,
+ "place:bayview house (smith terrace)|Scotland": null,
+ "place:greenhills|Scotland": [
+  55.747,
+  -4.196
+ ],
+ "oc:TS23": [
+  54.61,
+  -1.285
+ ],
+ "oc:BN41": [
+  50.841,
+  -0.217
+ ],
+ "oc:BN22": [
+  50.79,
+  0.284
+ ],
+ "oc:BN11": [
+  50.814,
+  -0.377
+ ],
+ "oc:BN23": [
+  50.798,
+  0.313
+ ],
+ "place:nairn town and county|Scotland": null,
+ "oc:KA7": [
+  55.447,
+  -4.631
+ ],
+ "oc:ME2": [
+  51.391,
+  0.481
+ ],
+ "place:bennachie view care home|Scotland": null,
+ "place:bennachie|Scotland": null,
+ "oc:ZE1": [
+  60.151,
+  -1.171
+ ],
+ "place:huntingdon|": [
+  52.331,
+  -0.184
+ ],
+ "oc:NE11": [
+  54.94,
+  -1.636
+ ],
+ "oc:BN18": [
+  50.845,
+  -0.59
+ ],
+ "place:jubilee|Scotland": null,
+ "oc:CV3": [
+  52.391,
+  -1.478
+ ],
+ "oc:CA15": [
+  54.712,
+  -3.481
+ ],
+ "oc:NE22": [
+  55.135,
+  -1.587
+ ],
+ "place:dareham|England": null,
+ "place:maldon|England": [
+  51.731,
+  0.678
+ ],
+ "place:dover|England": [
+  51.128,
+  1.308
+ ],
+ "place:aylesbury|England": [
+  51.817,
+  -0.811
+ ],
+ "oc:EX2": [
+  50.709,
+  -3.515
+ ],
+ "place:rugby|": [
+  52.372,
+  -1.263
+ ],
+ "place:cheadle|England": [
+  53.392,
+  -2.2
+ ],
+ "oc:RG41": [
+  51.417,
+  -0.863
+ ],
+ "place:sutton coldfield|": null,
+ "place:west midlands|": null,
+ "oc:B72": [
+  52.55,
+  -1.822
+ ],
+ "oc:G77": [
+  55.774,
+  -4.332
+ ],
+ "place:wolverhampton|": [
+  52.586,
+  -2.13
+ ],
+ "oc:BT10": [
+  54.56,
+  -5.985
+ ],
+ "place:shifnal|": [
+  52.67,
+  -2.373
+ ],
+ "place:brentwood|England": [
+  51.621,
+  0.306
+ ],
+ "oc:GU35": [
+  51.117,
+  -0.85
+ ],
+ "oc:DE14": [
+  52.804,
+  -1.644
+ ],
+ "place:worthing|England": [
+  50.814,
+  -0.371
+ ],
+ "place:weston-super-mare|England": [
+  51.346,
+  -2.976
+ ],
+ "oc:ML3": [
+  55.769,
+  -4.055
+ ],
+ "oc:WN7": [
+  53.498,
+  -2.518
+ ],
+ "oc:CR0": [
+  51.373,
+  -0.078
+ ],
+ "place:ivybridge|England": [
+  50.39,
+  -3.919
+ ],
+ "place:gloucester|England": [
+  51.865,
+  -2.247
+ ],
+ "place:swanley|England": [
+  51.398,
+  0.173
+ ],
+ "oc:SL6": [
+  51.524,
+  -0.729
+ ],
+ "place:leek|": [
+  53.106,
+  -2.021
+ ],
+ "place:lincoln|": [
+  53.235,
+  -0.538
+ ],
+ "oc:EN5": [
+  51.65,
+  -0.198
+ ],
+ "oc:IG1": [
+  51.559,
+  0.073
+ ],
+ "oc:TW18": [
+  51.428,
+  -0.504
+ ]
 }
