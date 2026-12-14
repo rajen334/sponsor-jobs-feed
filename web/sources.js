@@ -48,24 +48,79 @@
   }
   const levelOf = t => /\b(lead|principal|staff|head|architect)\b/i.test(t) ? 'Lead' : /\b(senior|sr\.?|snr)\b/i.test(t) ? 'Senior' : 'Mid';
 
-  /* ---- What the advert says about sponsorship (UK and EU wording) ---- */
-  const NO_SPONSOR = new RegExp([
-    /\b(?:no|not|unable to|cannot|can't|won't|will not|do not|does not|don't|are not able to|is not able to)\s+(?:able to\s+)?(?:offer|provide|support|consider|accept)?\s*(?:any\s+)?(?:visa\s+|work\s+)?sponsor(?:ship|ing)?\b/.source,
-    /sponsorship\s+(?:is\s+)?(?:not|unavailable|isn't)\b|without\s+(?:the\s+need\s+for\s+)?(?:current\s+or\s+future\s+)?(?:visa\s+)?sponsorship|not\s+(?:require|need)\s+(?:visa\s+)?sponsorship|no\s+visa\s+sponsorship/.source,
-    // Plain "must have the right to work" is boilerplate even at sponsors; "already", "full" or "unrestricted" rule sponsorship out.
-    /(?:must|need to|should)\s+already\s+(?:have|hold|possess)\s+(?:a\s+|the\s+)?(?:valid\s+)?(?:right to work|work permit|work authori[sz]ation)|(?:full|unrestricted|existing)\s+(?:uk\s+|eu\s+)?right to work|must\s+(?:have|hold)\s+(?:a\s+|an\s+)?(?:valid\s+)?eu\s+work\s+permit/.source,
-    /(?:eu|eea)\s+(?:citizenship|passport|work permit)\s+(?:is\s+)?(?:required|essential|mandatory)|unable to\s+(?:offer|provide)\s+(?:a\s+)?(?:visa|work permit)|without (?:the need for )?(?:a )?work permit/.source,
-    /\bkeine?\s+(?:visum|visa|arbeitserlaubnis|visa-?sponsoring|sponsoring)|arbeitserlaubnis\s+(?:für\s+(?:deutschland|die eu)\s+)?(?:ist\s+)?(?:zwingend\s+)?(?:erforderlich|vorausgesetzt)/.source,
-    /\bgeen\s+(?:visum|sponsoring|werkvergunning)|werkvergunning\s+(?:is\s+)?(?:vereist|verplicht)|stamp\s+4\s+(?:visa\s+)?(?:is\s+)?(?:required|essential)/.source,
-  ].join('|'), 'i');
-  const YES_SPONSOR = new RegExp([
-    /visa\s+sponsorship\s+(?:is\s+|can\s+be\s+|will\s+be\s+)?(?:available|offered|provided|considered|possible)|(?:can|will|able\s+to|happy\s+to|open\s+to)\s+(?:offer|provide|support|consider)\s+(?:visa\s+|skilled\s+worker\s+)?sponsorship/.source,
-    /sponsorship\s+(?:is\s+)?(?:available|offered|provided)|skilled\s+worker\s+(?:visa\s+)?sponsorship|we\s+(?:do\s+)?sponsor\s+visas|sponsorship\s+for\s+the\s+right\s+candidate|(?:can|will|are\s+able\s+to|able\s+to|happy\s+to)\s+sponsor\b/.source,
-    /tier\s?2\s+(?:visa\s+)?sponsorship|sponsorship\s+(?:can|could)\s+be\s+(?:offered|provided|considered|arranged)|(?:offer|offering|provide|providing|including)\s+(?:visa\s+|skilled\s+worker\s+)?sponsorship|sponsorship\s+(?:is\s+)?on\s+offer/.source,
-    /visa\s+(?:support|assistance)|relocation\s+(?:package|support|assistance|bonus|budget|allowance)|(?:eu\s+)?blue\s+card|blaue\s+karte|visa-?unterst(?:ü|ue)tzung|umzugs?(?:unterst(?:ü|ue)tzung|hilfe|pauschale)/.source,
-    /kennismigrant|highly\s+skilled\s+migrant|30%[- ](?:ruling|regeling)|critical\s+skills\s+(?:employment\s+)?permit|(?:employment|work)\s+permits?\s+(?:will\s+be|can\s+be|is|are)\s+(?:provided|arranged|supported|sponsored)|work\s+permit\s+(?:support|sponsorship)/.source,
-  ].join('|'), 'i');
-  const sponsorshipSignal = text => NO_SPONSOR.test(text) ? 'not offered' : YES_SPONSOR.test(text) ? 'offered' : 'not mentioned';
+  /* ---- What the advert says about sponsorship (UK and EU wording), read sentence by sentence ----
+     Finding the word "sponsorship" isn't enough: "we are unable to offer sponsorship", "sponsorship is not guaranteed"
+     (an offer, case by case), "candidates who do not require sponsorship are also welcome" and "you must have the right
+     to work without sponsorship" all contain it. Each sentence that mentions sponsorship, a visa, a work permit or the
+     right to work is classed as ruling sponsorship out, offering it, or neither. One sentence that rules it out wins
+     ("We are a licensed sponsor. Unfortunately this role is not eligible for sponsorship."). */
+  const re = parts => new RegExp(parts.map(p => p.source || p).join('|'), 'i');
+  // "not", "unable to", "can't", "we are not in a position to" …
+  const NEG = String.raw`(?:not|never|no\s+longer|unable\s+to|cannot|can\s+not|can't|won't|will\s+not|do\s+not|don't|does\s+not|doesn't|are\s+not|aren't|is\s+not|isn't|am\s+not)`;
+  // Words that can sit between the negation and "sponsor…": "are not currently able to offer UK visa sponsorship".
+  const FILL = String.raw`(?:\s+(?:currently|presently|at\s+(?:this|the\s+present)\s+time|at\s+present|unfortunately|able\s+to|in\s+a\s+position\s+to|be|to|for|open\s+to|eligible|offer(?:ing)?|provid(?:e|ing)|support(?:ing)?|consider(?:ing)?|accept(?:ing)?|issu(?:e|ing)|arrang(?:e|ing)|facilitat(?:e|ing)|apply(?:ing)?\s+for|grant(?:ing)?|giv(?:e|ing)|any|a|an|the|uk|eu|visas?|work|employment|skilled\s+worker|tier\s*2|immigration|this|role|position))`;
+  const SPONSOR_NO = re([
+    // "we are unable to offer visa sponsorship", "we do not currently sponsor", "this is not a sponsored role", "not eligible for sponsorship"
+    String.raw`\b${NEG}${FILL}{0,7}\s+sponsor(?:ship|ing|ed|s)?\b`,
+    // "no sponsorship", "no visa sponsorship available" (not "no sponsorship fees")
+    /\bno\s+(?:(?:uk|visa|work|employment|skilled\s+worker|tier\s*2)\s+){0,2}sponsor(?:ship|ing)?\b(?!\s+(?:fees?|costs?|charges?))/,
+    // "sponsorship is not available", "sponsorship isn't something we can offer", "sponsorship: no", "sponsorship not required"
+    /sponsorship\s+(?:(?:is|are|will|can|could|would)\s+not|isn't|aren't|won't|can't|cannot|couldn't|wouldn't|not)\s+(?:be\s+|currently\s+)?(?:available|offered|provided|possible|supported|considered|an\s+option|on\s+offer|given|granted|required|needed|something|feasible|in\s+place)\b/,
+    /sponsorship\s+(?:is\s+)?unavailable|sponsorship\s*(?:offered|available|provided)?\s*[:\-–]\s*(?:no|none|n\/a|not\s+(?:available|offered|provided))\b/,
+    // The candidate mustn't need it: "without sponsorship", "must not require sponsorship now or in the future"
+    /\b(?:without|not\s+(?:require|need)|no\s+need\s+for|never\s+(?:require|need))\s+(?:the\s+need\s+for\s+|requiring\s+|needing\s+|any\s+|current\s+or\s+future\s+|future\s+|employer\s+|company\s+|(?:uk|eu|visa|work|employment|immigration|skilled\s+worker|tier\s*2)\s+)*sponsor/,
+    /\b(?:will\s+not|won't|do\s+not|don't|does\s+not|doesn't|must\s+not)\s+(?:now\s+or\s+in\s+the\s+future\s+)?(?:require|need)\s+(?:(?:visa|work|employment|any)\s+)*sponsor/,
+    // Applicants who need it are turned away: "unable to consider applicants who require sponsorship", "please do not apply if you need a visa"
+    /\b(?:unable\s+to|cannot|can't|not\s+able\s+to|will\s+not|won't|do\s+not|don't|are\s+not\s+(?:able|in\s+a\s+position)\s+to)\s+(?:currently\s+)?(?:consider|accept|progress|process|proceed\s+with|employ|hire|take\s+forward|support)\s+[^.;]{0,60}?(?:requir|need|seek)\w*\s+(?:a\s+|any\s+|visa\s+|work\s+)*(?:sponsor|visa|work\s+permit)/,
+    /(?:requir|need)\w*\s+(?:(?:visa|work|a|any)\s+)*(?:sponsorship|visa|work\s+permit)[^.;]{0,40}?\b(?:will\s+not|won't|cannot|can't|unable\s+to|not)\s+(?:be\s+)?(?:considered|accepted|eligible|progressed|able\s+to\s+apply|apply)/,
+    /\b(?:do\s+not|don't)\s+apply\s+if\s+you\s+(?:will\s+)?(?:now\s+or\s+in\s+the\s+future\s+)?(?:require|need)/,
+    /\bonly\s+(?:be\s+)?(?:able\s+to\s+)?(?:consider|accept)\s+[^.;]{0,60}?(?:right\s+to\s+work|(?:do\s+not|don't)\s+(?:require|need))/,
+    // Right to work that must already exist: "full / unrestricted right to work", "must already hold a work permit"
+    /(?:full|unrestricted|existing|permanent|indefinite)\s+(?:uk\s+|eu\s+)?(?:right\s+to\s+work|work\s+(?:rights|authori[sz]ation))|right\s+to\s+work\s+(?:in\s+the\s+(?:uk|eu)\s+)?without\s+(?:restriction|any\s+restriction|limitation)/,
+    /(?:must|need\s+to|should)\s+already\s+(?:have|hold|possess)\s+(?:a\s+|the\s+)?(?:valid\s+)?(?:right\s+to\s+work|work\s+permit|work\s+authori[sz]ation|visa)|must\s+(?:have|hold)\s+(?:a\s+|an\s+)?(?:valid\s+)?eu\s+work\s+permit/,
+    /does(?:\s+not|n't)\s+meet\s+the\s+(?:home\s+office\s+)?(?:eligibility\s+|salary\s+)?(?:requirements|criteria|threshold)\s+for\s+(?:a\s+)?(?:visa\s+|skilled\s+worker\s+|health\s+(?:and|&)\s+care\s+)?(?:sponsorship|visa)/,
+    // Ireland, Germany, the Netherlands
+    /(?:eu|eea)\s+(?:citizenship|passport|work\s+permit)\s+(?:is\s+)?(?:required|essential|mandatory)|unable\s+to\s+(?:offer|provide)\s+(?:a\s+)?(?:visa|work\s+permit)|without\s+(?:the\s+need\s+for\s+)?(?:a\s+)?work\s+permit/,
+    /\bkeine?\s+(?:visum|visa|arbeitserlaubnis|visa-?sponsoring|sponsoring)|arbeitserlaubnis\s+(?:für\s+(?:deutschland|die\s+eu)\s+)?(?:ist\s+)?(?:zwingend\s+)?(?:erforderlich|vorausgesetzt)/,
+    /\bgeen\s+(?:visum|sponsoring|werkvergunning)|werkvergunning\s+(?:is\s+)?(?:vereist|verplicht)|stamp\s+4\s+(?:visa\s+)?(?:is\s+)?(?:required|essential)/,
+  ]);
+  // A sentence that mentions not needing sponsorship but welcomes everyone: "whether or not you require sponsorship".
+  const SPONSOR_EITHER = /\bwhether\s+or\s+not\b|\bregardless\s+of\b|\birrespective\s+of\b|\bwith\s+or\s+without\b|\b(?:are\s+)?(?:also|equally|both)\s+welcome\b|\bas\s+well\s+as\s+(?:those|candidates|applicants)\b/i;
+  const SPONSOR_YES = re([
+    // "we can sponsor", "we are able to offer visa sponsorship", "we may be able to offer sponsorship"
+    /\b(?:can|could|will|are\s+able\s+to|is\s+able\s+to|able\s+to|happy\s+to|open\s+to|willing\s+to|pleased\s+to|may\s+be\s+able\s+to|in\s+a\s+position\s+to)\s+(?:also\s+)?(?:offer|provide|support|consider|arrange|facilitate|assist\s+with|help\s+with)?\s*(?:(?:visa|skilled\s+worker|work\s+permit|tier\s*2|uk)\s+)*sponsor/,
+    // "sponsorship is available", "visa sponsorship may be available for the right candidate", "sponsorship: yes"
+    /sponsorship\s+(?:is\s+|may\s+be\s+|can\s+be\s+|will\s+be\s+|could\s+be\s+|might\s+be\s+)?(?:available|offered|provided|considered|possible|on\s+offer|arranged|supported)|sponsorship\s*[:\-–]\s*(?:yes|available|offered)/,
+    /(?:offer|offering|offers|provide|providing|provides|including|includes)\s+(?:full\s+)?(?:(?:visa|skilled\s+worker|tier\s*2|uk)\s+)*sponsorship|sponsorship\s+for\s+the\s+right\s+candidate|skilled\s+worker\s+(?:visa\s+)?sponsorship|tier\s?2\s+(?:visa\s+)?sponsorship/,
+    // Conditional offers still offer: "sponsorship is not guaranteed and is assessed case by case"
+    /sponsorship\s+(?:is\s+|may\s+be\s+|will\s+be\s+)?(?:not\s+guaranteed|subject\s+to|assessed|considered\s+on\s+a\s+case)/,
+    /we\s+(?:do\s+|can\s+|will\s+)?sponsor\s+(?:visas|skilled\s+worker|candidates|international|overseas)|we\s+(?:are|'re)\s+(?:a\s+|an\s+)?(?:licensed|licenced|registered|approved|uk\s+visa|home\s+office)\s+(?:visa\s+)?sponsor|(?:hold|have)\s+a\s+(?:valid\s+)?sponsor(?:ship)?\s+licen[cs]e/,
+    /(?:applications?|applicants?|candidates?)\s+(?:from\s+(?:those|candidates|people|individuals)\s+)?(?:who\s+)?(?:requir|need)\w*\s+(?:visa\s+)?sponsorship\s+(?:are\s+|is\s+|will\s+be\s+)?(?:welcome|encouraged|considered|accepted)|welcome\s+applications?\s+from[^.;]{0,50}?(?:requir|need)\w*\s+(?:visa\s+)?sponsorship/,
+    // Ireland, Germany, the Netherlands: visa support, relocation, Blue Card, knowledge migrant, critical skills permit
+    /visa\s+(?:support|assistance)|relocation\s+(?:package|support|assistance|bonus|budget|allowance)|(?:eu\s+)?blue\s+card|blaue\s+karte|visa-?unterst(?:ü|ue)tzung|umzugs?(?:unterst(?:ü|ue)tzung|hilfe|pauschale)/,
+    /kennismigrant|highly\s+skilled\s+migrant|30%[- ](?:ruling|regeling)|critical\s+skills\s+(?:employment\s+)?permit|(?:employment|work)\s+permits?\s+(?:will\s+be|can\s+be|is|are)\s+(?:provided|arranged|supported|sponsored)|work\s+permit\s+(?:support|sponsorship)/,
+  ]);
+  const SPONSOR_TOPIC = /sponsor|visa|work\s*permit|right\s+to\s+work|work\s+authori[sz]ation|blue\s+card|blaue\s+karte|kennismigrant|skilled\s+migrant|30%|stamp\s*4|arbeitserlaubnis|werkvergunning|relocat|umzug|\bcos\b/i;
+  // An advert's sentences (HTML or plain text). Block tags and list bullets end a sentence; ".NET" doesn't.
+  const sentencesOf = text => String(text || '').replace(/[‘’]/g, "'")
+    .replace(/<\/?(?:p|li|br|div|h\d|ul|ol|tr|td)\b[^>]*>/gi, '\n').replace(/<[^>]+>/g, ' ')
+    .replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&#39;|&apos;/g, "'").replace(/&quot;/g, '"')
+    .split(/\n+|(?<=[.!?;])\s+|\s[•·▪●]\s/).map(s => s.replace(/\s+/g, ' ').trim()).filter(Boolean);
+  // { signal: 'offered' | 'not offered' | 'not mentioned', sentence } — the sentence that decided it.
+  // opts.extraNo / opts.extraYes: more patterns (care adverts); opts.skipYes: sentences that can't count as an offer (scam warnings).
+  function sponsorshipVerdict(text, opts = {}) {
+    let yes = null;
+    for (const s of sentencesOf(text)) {
+      if (!SPONSOR_TOPIC.test(s) && !(opts.extraNo && opts.extraNo.test(s))) continue;
+      const no = SPONSOR_NO.test(s) || (opts.extraNo && opts.extraNo.test(s));
+      const offer = (SPONSOR_YES.test(s) || (opts.extraYes && opts.extraYes.test(s))) && !(opts.skipYes && opts.skipYes.test(s));
+      // "sponsorship is not guaranteed" offers; "do not require sponsorship" next to "whether or not" turns nobody away.
+      if (no && !(offer && /not\s+guaranteed|subject\s+to|case[- ]by[- ]case/i.test(s)) && !SPONSOR_EITHER.test(s)) return { signal: 'not offered', sentence: s };
+      if (offer && !yes) yes = s;
+    }
+    return yes ? { signal: 'offered', sentence: yes } : { signal: 'not mentioned', sentence: '' };
+  }
+  const sponsorshipSignal = text => sponsorshipVerdict(text).signal;
 
   /* ---- Text helpers ---- */
   const plainText = s => (s || '').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&')
@@ -243,7 +298,7 @@
   // Why an Irish, German or Dutch job doesn't fit, or '' when it does (used again by finalize-jobs.js on stored jobs).
   function abroadReason(j) {
     const text = plainText(j.description);
-    if (NO_SPONSOR.test(text)) return 'advert rules out sponsorship';
+    if (sponsorshipSignal(j.description) === 'not offered') return 'advert rules out sponsorship';
     if (HOME_ONLY.test(text)) return 'only for people already living or allowed to work there';
     if (abroadRoute(j)) return '';
     return { IE: 'no Irish work permits issued and no relocation offered', NL: 'not an IND sponsor, no visa support and not an English-language advert',
@@ -253,17 +308,23 @@
   // Runs the searches and reads each candidate advert. http(url) -> Promise<string>; onProgress({ step, done, total, found }).
   async function collect({ countries, cats, http, registers, pages = 2, maxDetails = 30, delay = 700, onProgress = () => {}, stop = () => false }) {
     const sleep = ms => new Promise(r => setTimeout(r, ms));
+    // LinkedIn answers HTTP 429 when asked too quickly: wait and try again (twice) before giving up on that page.
+    const get = async url => { for (let i = 0; ; i++) { try { return await http(url); } catch (e) { if (i < 2 && /429/.test(e.message)) { await sleep(5000 * (i + 1)); continue; } throw e; } } };
     const plan = cats.flatMap(cat => countries.flatMap(country => queries(cat, country).map(kw => ({ cat, country, kw }))));
-    const jobs = [], seen = new Set();
+    // stats: what LinkedIn actually answered, so the app can tell "no new jobs" from "LinkedIn didn't answer".
+    const jobs = [], seen = new Set(), stats = { requests: 0, failed: 0, listings: 0, adverts: 0, lastError: '' };
+    jobs.stats = stats;
     let done = 0;
     for (const group of cats.flatMap(cat => countries.map(country => ({ cat, country })))) {
       const cards = new Map();
       for (const q of plan.filter(p => p.cat === group.cat && p.country === group.country)) {
         for (let p = 0; p < pages && !stop(); p++) {
           let html = '';
-          try { html = await http(searchUrl(q.kw, q.country, p * 10)); } catch (e) { onProgress({ step: `${COUNTRIES[q.country].short} ${q.kw}: ${e.message}`, done, total: plan.length, found: jobs.length }); }
+          stats.requests++;
+          try { html = await get(searchUrl(q.kw, q.country, p * 10)); } catch (e) { stats.failed++; stats.lastError = e.message; onProgress({ step: `${COUNTRIES[q.country].short} ${q.kw}: ${e.message}`, done, total: plan.length, found: jobs.length }); }
           await sleep(delay);
           const found = parseSearch(html);
+          stats.listings += found.length;
           for (const c of found) if (!seen.has(c.id) && roleOk(group.cat, c.title)) { seen.add(c.id); cards.set(c.id, c); }
           if (found.length < 10) break;
         }
@@ -278,7 +339,8 @@
       for (const { c } of ranked) {
         if (stop()) break;
         let html = '';
-        try { html = await http(detailUrl(c.id)); } catch { /* skipped */ }
+        stats.requests++;
+        try { html = await get(detailUrl(c.id)); stats.adverts++; } catch (e) { stats.failed++; stats.lastError = e.message; }
         await sleep(delay);
         const job = parseJob(c, html, group.country, group.cat);
         const who = job && sponsorFor(job, group.country, registers);
@@ -288,7 +350,7 @@
     return jobs;
   }
 
-  const api = { COUNTRIES, QUERIES, queries, roleOk, levelOf, NO_SPONSOR, YES_SPONSOR, sponsorshipSignal, plainText, sanitise, parseSalary,
+  const api = { COUNTRIES, QUERIES, queries, roleOk, levelOf, SPONSOR_NO, SPONSOR_YES, sentencesOf, sponsorshipVerdict, sponsorshipSignal, plainText, sanitise, parseSalary,
     ukSponsors, intlSponsors, intlName, skilledWorkerA, likelihood, HOME_ONLY, abroadReason, abroadRoute, germanyRoute, CHANCENKARTE, UK_THRESHOLD, searchUrl, detailUrl, parseSearch, parseJob, sponsorFor, collect };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.JobSources = api;

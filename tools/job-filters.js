@@ -63,12 +63,8 @@ function parseSalary(text) {
 
 // What the advert itself says about visa sponsorship: 'offered', 'not offered' or 'not mentioned'.
 // The wording rules (UK, plus Irish, German and Dutch phrases) are shared with the app's internet sync: web/sources.js.
-const { NO_SPONSOR, YES_SPONSOR } = require('../web/sources');
-function sponsorshipSignal(text) {
-  if (NO_SPONSOR.test(text)) return 'not offered';
-  if (YES_SPONSOR.test(text)) return 'offered';
-  return 'not mentioned';
-}
+// Read sentence by sentence (web/sources.js sponsorshipVerdict), so 'sponsorship is not guaranteed' isn't read as a refusal.
+const { sponsorshipSignal, sponsorshipVerdict } = require('../web/sources');
 
 // A title naming .NET/C# is enough; a generic title ("Software Engineer") needs the description to
 // mention the stack more than once, and a title naming another main language is not a .NET role.
@@ -123,5 +119,5 @@ const PROFILES = {
   qa: { label: 'QA / testing', titleOk: isQaTitle, agencyTitleOk: isQaTitle, isRole: isQaRole },
 };
 
-module.exports = { RELEVANT, EXCLUDE_LEVEL, NOT_PERMANENT, DEV_ROLE, SENIOR, UA, sleep, getText, getTextCurl, plainText, sanitise, trimHtml, parseSalary, sponsorshipSignal,
+module.exports = { RELEVANT, EXCLUDE_LEVEL, NOT_PERMANENT, DEV_ROLE, SENIOR, UA, sleep, getText, getTextCurl, plainText, sanitise, trimHtml, parseSalary, sponsorshipSignal, sponsorshipVerdict,
   isDotnetRole, isQaTitle, isQaRole, qaKind, inBand, levelOf, sortJobs, PROFILES };

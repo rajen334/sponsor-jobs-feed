@@ -35,8 +35,10 @@ const excludedCare = C.excludedCompanies();
 // employers. Every advert from a licensed employer is kept and tagged with its sponsorship wording; agency adverts need
 // to offer sponsorship. The fetchers store the verdict from the full advert (descriptions are shortened), so it's reused.
 function careStatus(j, text) {
-  if (j.sponsorship && j.sponsorship !== 'not mentioned') return j.sponsorship;
-  return j.nhs ? C.nhsSponsorship(text, j.nhsStatement) : C.careSponsorship(text);
+  // Re-read the stored text with the current rules first, so a refusal is caught even if an older check missed it.
+  const now = j.nhs ? C.nhsSponsorship(text, j.nhsStatement) : C.careSponsorship(text);
+  if (now === 'not offered' || now === 'professional only') return now;
+  return j.sponsorship && j.sponsorship !== 'not mentioned' ? j.sponsorship : now;
 }
 function keepCare(j) {
   const text = F.plainText(j.description);
@@ -60,7 +62,7 @@ function keepCare(j) {
 // Ireland, Germany and the Netherlands: employers that have hired from abroad and can sponsor (Irish permits, IND recognised
 // sponsor, or a German advert offering visa support), open to people moving from the UK. Rules in web/sources.js.
 function keepIntl(j) {
-  const reason = F.sponsorshipSignal(F.plainText(j.description)) === 'not offered' ? 'advert rules out sponsorship'
+  const reason = F.sponsorshipSignal(j.description) === 'not offered' ? 'advert rules out sponsorship'
     : S.abroadReason(j) || (closed(j) ? 'closed' : '');
   if (reason) { dropped.push(`${j.country}, ${reason}: ${j.title} @ ${j.company}`); return false; }
   return true;
@@ -69,7 +71,7 @@ data.jobs = data.jobs.filter(j => {
   if (j.country && j.country !== 'UK') return keepIntl(j);
   if (j.category === 'care') return keepCare(j);
   const text = F.plainText(j.description);
-  const sponsorship = F.sponsorshipSignal(text);
+  const sponsorship = F.sponsorshipSignal(j.description);
   const agency = (j.employerType || (j.sponsor ? 'Direct' : 'Agency')) === 'Agency';
   const qa = j.category === 'qa';
   const reason = qa && !F.isQaRole(j.title, text) ? 'not a software QA / testing role'
@@ -109,7 +111,7 @@ for (const j of data.jobs) {
   j.employerType = isAgency(j.company) ? 'Agency' : j.employerType || (j.sponsor ? 'Direct' : 'Agency');
   if (j.category === 'care') { j.level = 'Care'; j.careKind = j.nhs ? C.nhsKind(j.title) : C.careKind(j.title); }
   else {
-    j.level = F.levelOf(j.title); j.sponsorship = F.sponsorshipSignal(F.plainText(j.description));
+    j.level = F.levelOf(j.title); j.sponsorship = F.sponsorshipSignal(j.description);
     if (j.category === 'qa') j.qaKind = F.qaKind(j.title, F.plainText(j.description));
   }
   const url = byKey.get(key(j.company)) || (j.sponsor && byKey.get(key(j.sponsor.name)));

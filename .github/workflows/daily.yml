@@ -6,6 +6,10 @@ on:
   schedule:
     - cron: '30 5 * * *'      # 05:30 UTC
   workflow_dispatch:
+  # A change to the fetchers or the sponsorship rules republishes the feed straight away, re-checking every listed job.
+  push:
+    branches: [main]
+    paths: ['tools/**', 'web/sources.js']
 permissions:
   contents: read
   pages: write
@@ -29,6 +33,8 @@ jobs:
           curl -sfL "$base/state/sponsor-evidence.json" -o tools/sponsor-evidence.json || true
           curl -sfL "$base/state/geo-cache.json" -o tools/geo-cache.json || true
           curl -sfL "$base/sponsors.js" -o web/data/sponsors.js || true
+      - name: Sponsorship wording tests
+        run: node tools/test-sponsorship.js
       - name: Irish and Dutch sponsor data
         run: node tools/build-intl-sponsors.js || echo "Kept the previous Irish and Dutch data"
       - name: Sponsor register and job boards
